@@ -22,11 +22,10 @@ src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Devel
 - 🔄 Experienced in CI/CD pipeline automation using Jenkins and GitHub Actions.
 - 🐳 Knowledge of Docker and containerization.
 - ☸️ Learning and working with Kubernetes.
-- 🏗️ Interested in Infrastructure as Code using Terraform.
 - 📊 Interested in monitoring, logging and cloud infrastructure.
 - 🌱 Continuously improving my DevOps and cloud automation skills.
 - 💬 Ask me about AWS, Linux, Git, Jenkins, Docker and CI/CD.
-- 📫 Reach me at: your-email@gmail.com
+- 📫 Reach me at: dsaikumarv29@gmail.com
 
 ### 🛠️ Technical Skills
 
@@ -87,7 +86,7 @@ src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Devel
 | Category | Technologies |
 |---|---|
 | Cloud | AWS EC2, S3, IAM, VPC, CloudWatch |
-| Operating System | Linux, Ubuntu, Amazon Linux |
+| Operating System | Linux, Amazon Linux |
 | Version Control | Git, GitHub |
 | CI/CD | Jenkins, GitHub Actions |
 | Containers | Docker, Kubernetes |
@@ -108,7 +107,7 @@ src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Devel
 ### 🤝 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="blank">
+<a href="https://linkedin.com/in/Saikumar_Devangula" target="(https://linkedin.com/in/Saikumar_Devangula)">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="35"/>
 </a>
 <a href="https://github.com/YOUR-GITHUB-USERNAME" target="blank">
