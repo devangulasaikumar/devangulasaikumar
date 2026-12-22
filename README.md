@@ -18,7 +18,7 @@ src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Devel
 ### 👨‍💻 About Me
 
 - 💼 DevOps Engineer with 2 years of experience.
-- ☁️ Working with AWS Cloud Services and Linux Administration.
+- ☁️ Working with AWS Cloud Services 
 - 🔄 Experienced in CI/CD pipeline automation using Jenkins and GitHub Actions.
 - 🐳 Knowledge of Docker and containerization.
 - ☸️ Learning and working with Kubernetes.
@@ -107,7 +107,7 @@ src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Devel
 ### 🤝 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/Saikumar_Devangula" target="(https://linkedin.com/in/Saikumar_Devangula)">
+<a href="(https://www.linkedin.com/in/devangulasaikumar/)" target="(https://www.linkedin.com/in/devangulasaikumar/))">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="35"/>
 </a>
 <a href="https://github.com/YOUR-GITHUB-USERNAME" target="blank">
