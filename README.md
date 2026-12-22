@@ -1,35 +1,133 @@
-![MasterHead](https://camo.githubusercontent.com/5b1d292467a7b41f288e50d450674ef3cfb99862405c58b6d440957ae3519c22/68747470733a2f2f666972656261736573746f726167652e676f6f676c65617069732e636f6d2f76302f622f666c6578692d636f64696e672e61707073706f742e636f6d2f6f2f64656d706769372d35323066386435662d363364342d343435332d383832322d6462633134396165323766382e6769663f616c743d6d6564696126746f6b656e3d39316330633762322d393363332d343032392d623031312d316138373033633537333064)
-<h1 align="center">Hi 👋, I'm Sai kumar Devangula</h1>
-<h3 align="center">A passionate full stack developer </h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
+<!-- Replace the links and usernames with your actual details -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=devangulasaikumar&label=Profile%20views&color=0e75b6&style=flat" alt="devangulasaikumar" /> </p>
+<h1 align="center">Hi 👋, I'm Sai Kumar Devangula</h1>
 
+<h3 align="center">
+  DevOps Engineer | AWS Cloud | CI/CD | Docker | Kubernetes
+</h3>
 
-- 🌱 I’m currently learning **Java Frameworks and ReactJs**
-
-- 👨‍💻 All of my projects are available at [portolfilo link](portolfilo link)
-
-- 📝 I regularly write articles on blog [https://saistudyworld.blogspot.com/]
-
-- 📫 How to reach me **dsaikumarv29@gmail.com**
-
-- 📄 Know about my experiences [resume link]
-
-- ⚡ Fun fact **Most of my free time i used to watch scifi movies**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/hackerrank" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hackerrank" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=DevOps+Engineer;AWS+Cloud+Enthusiast;CI%2FCD+Automation;Docker+%26+Kubernetes;Infrastructure+as+Code&center=true&width=500&height=50">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<img align="right" alt="DevOps Engineer"
+width="380"
+src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=devangulasaikumar&show_icons=true&locale=en&layout=compact" alt="devangulasaikumar" /></p>
+### 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=devangulasaikumar&show_icons=true&locale=en" alt="devangulasaikumar" /></p>
+- 💼 DevOps Engineer with 2 years of experience.
+- ☁️ Working with AWS Cloud Services and Linux Administration.
+- 🔄 Experienced in CI/CD pipeline automation using Jenkins and GitHub Actions.
+- 🐳 Knowledge of Docker and containerization.
+- ☸️ Learning and working with Kubernetes.
+- 🏗️ Interested in Infrastructure as Code using Terraform.
+- 📊 Interested in monitoring, logging and cloud infrastructure.
+- 🌱 Continuously improving my DevOps and cloud automation skills.
+- 💬 Ask me about AWS, Linux, Git, Jenkins, Docker and CI/CD.
+- 📫 Reach me at: your-email@gmail.com
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=devangulasaikumar&" alt="devangulasaikumar" /></p>
+### 🛠️ Technical Skills
+
+<p align="left">
+
+<a href="https://aws.amazon.com/">
+<img src="https://skillicons.dev/icons?i=aws" width="45" alt="AWS"/>
+</a>
+
+<a href="https://www.linux.org/">
+<img src="https://skillicons.dev/icons?i=linux" width="45" alt="Linux"/>
+</a>
+
+<a href="https://git-scm.com/">
+<img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
+</a>
+
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+</a>
+
+<a href="https://www.jenkins.io/">
+<img src="https://skillicons.dev/icons?i=jenkins" width="45" alt="Jenkins"/>
+</a>
+
+<a href="https://www.docker.com/">
+<img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker"/>
+</a>
+
+<a href="https://kubernetes.io/">
+<img src="https://skillicons.dev/icons?i=kubernetes" width="45" alt="Kubernetes"/>
+</a>
+
+<a href="https://www.terraform.io/">
+<img src="https://skillicons.dev/icons?i=terraform" width="45" alt="Terraform"/>
+</a>
+
+<a href="https://www.python.org/">
+<img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/>
+</a>
+
+<a href="https://www.gnu.org/software/bash/">
+<img src="https://skillicons.dev/icons?i=bash" width="45" alt="Bash"/>
+</a>
+
+<a href="https://prometheus.io/">
+<img src="https://skillicons.dev/icons?i=prometheus" width="45" alt="Prometheus"/>
+</a>
+
+<a href="https://grafana.com/">
+<img src="https://skillicons.dev/icons?i=grafana" width="45" alt="Grafana"/>
+</a>
+
+</p>
+
+### ☁️ DevOps Tools & Technologies
+
+| Category | Technologies |
+|---|---|
+| Cloud | AWS EC2, S3, IAM, VPC, CloudWatch |
+| Operating System | Linux, Ubuntu, Amazon Linux |
+| Version Control | Git, GitHub |
+| CI/CD | Jenkins, GitHub Actions |
+| Containers | Docker, Kubernetes |
+| IaC | Terraform |
+| Scripting | Bash, Python |
+| Web Servers | Nginx, Apache |
+| Monitoring | Prometheus, Grafana |
+| Build Tools | Maven |
+
+### 🚀 Featured DevOps Projects
+
+- AWS Infrastructure Provisioning using Terraform
+- End-to-End CI/CD Pipeline using Jenkins and Docker
+- Dockerized Web Application Deployment on AWS EC2
+- Kubernetes Application Deployment and Monitoring
+- AWS Cloud Monitoring using CloudWatch and Grafana
+
+### 🤝 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="blank">
+<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="35"/>
+</a>
+<a href="https://github.com/YOUR-GITHUB-USERNAME" target="blank">
+<img align="center" src="https://skillicons.dev/icons?i=github" height="35"/>
+</a>
+</p>
+
+### 📊 GitHub Statistics
+
+<p>
+<img align="center"
+src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight"
+alt="GitHub Stats"/>
+</p>
+
+<p>
+<img align="center"
+src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=tokyonight"
+alt="GitHub Streak"/>
+</p>
+
+<h3 align="center">🚀 Automate Everything. Deploy Anything. Scale Everywhere.</h3>
